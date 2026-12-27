@@ -1,0 +1,37 @@
+﻿<Window x:Class="up01.CatalogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:up01"
+        mc:Ignorable="d"
+        Title="Каталог товаров" Height="490" Width="800" FontFamily="Calibri" Background="White">
+
+    <StackPanel Margin="15">
+        <WrapPanel VerticalAlignment="Center" Margin="0,0,0,20">
+            <Image Source="/Images/Logo/Чудо Обувь.png" Width="33"/>
+            <Label Content="Чудо Обувь" FontSize="16" FontWeight="Bold" Foreground="#FF70B2AF" VerticalAlignment="Center"/>
+            <Button Name="Back_btn" Content="Выйти" Click="Back_btn_Click" Foreground="White" Background="#FF70B2AF" Width="65" Margin="25,5,5,5"/>
+            <Button Name="Korzina_btn" Content="Корзина" Click="Korzina_btn_Click" Foreground="White" Background="#FF70B2AF" Width="75" Margin="5"/>
+            <Label Name="FIO" FontSize="14" Foreground="#FF70B2AF" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        </WrapPanel>
+        <Border Background="#FFD2F6E7" Padding="8" Margin="0,0,0,15">
+            <WrapPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <StackPanel Margin="5">
+                    <Label Content="Сортировка"/>
+                    <ComboBox Name="Sortirovka" Width="110" Height="25"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <Label Content="Фильтр"/>
+                    <ComboBox Name="Filter" Width="110" Height="25"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <Label Content="Поиск"/>
+                    <TextBox Name="PoiskBox" Width="180" Height="25"/>
+                </StackPanel>
+                <Button Name="EditSpisok_btn" Content="Применить" Click="EditSpisok_btn_Click" Foreground="White" Background="#FF70B2AF" Height="27" Margin="5,30,5,0"/>
+            </WrapPanel>
+        </Border>
+        <ListBox Name="ListBox_Tovar" SelectionChanged="ListBox_Tovar_SelectionChanged" Background="#FFD2F6E7" Height="280" HorizontalAlignment="Stretch"/>
+    </StackPanel>
+</Window>
